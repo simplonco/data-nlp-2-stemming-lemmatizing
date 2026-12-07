@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "NLP 2 - Stemming & Lemmatizing"
+description: "Regroupe les mots de même racine avec deux techniques de preprocessing : le stemming avec NLTK et le lemmatizing avec spaCy."
+github_org: simplonco
+lang: fr
+
+show_toc: true
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
